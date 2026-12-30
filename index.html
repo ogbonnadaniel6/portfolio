@@ -1,365 +1,361 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Ogbonna | Portfolio</title>
+    <meta name="description" content="Daniel Ogbonna is a customer experience and support specialist building practical, user-friendly digital experiences.">
+    <meta name="theme-color" content="#f6f8f7">
+    <title>Daniel Ogbonna | Customer Experience & Support</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
-    <header>
-        <nav>
-            <h1>Daniel Ogbonna</h1>
-            <button class="menu-toggle" aria-label="Open navigation menu">☰
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="#home" aria-label="Daniel Ogbonna, home">
+                <span class="brand-mark" aria-hidden="true">DO</span>
+                <span class="brand-copy">
+                    <strong>Daniel Ogbonna</strong>
+                    <span>Portfolio</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-controls="primary-navigation"
+                aria-expanded="false" aria-label="Open navigation menu">
+                <span class="menu-icon" aria-hidden="true"></span>
             </button>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#impact">Impact</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+
+            <nav class="primary-nav" aria-label="Main navigation">
+                <ul class="nav-links" id="primary-navigation">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a class="nav-contact" href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
-        <section id="home">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <p class="intro">Hello, I'm</p>
-                    <h2>Daniel Ogbonna</h2>
-                    <h3>Customer Experience & Support Specialist</h3>
-                    <p> I have 3+ years of experience in customer support and
-                        customer experience, while developing my skills in
-                        front-end development through practical projects.
+    <main id="main-content">
+        <section class="hero-section" id="home">
+            <div class="hero-shell">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Customer experience · Technical support · Front-end</p>
+                    <h1>Making digital experiences work <span>better for people.</span></h1>
+                    <p class="hero-lede">
+                        I’m Daniel, a customer experience and support specialist who
+                        brings a product mindset to customer problems and builds
+                        practical, user-friendly web experiences.
                     </p>
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn primary-btn">
-                            View Projects
-                        </a>
-                        <a href="#contact" class="btn secondary-btn">
-                            Contact Me
-                        </a>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">Explore my work</a>
+                        <a class="button button-secondary" href="#contact">Let’s connect</a>
                     </div>
-                </div>
-                <div class="hero-image">
-                    <div class="image-placeholder">
-                        <img src="myimage.jpg" alt="Daniel Ogbonna">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="about">
-            <div class="section-heading">
-                <p>GET TO KNOW ME</p>
-                <h2>About Me</h2>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p> I'm a Customer Experience & Support Specialist with
-                        over 3 years of experience helping customers navigate
-                        digital products, resolving technical issues, and
-                        working with product and engineering teams to improve
-                        the customer experience.
-                    </p>
-                    <p> I'm also developing my front-end development skills,
-                        with a focus on building responsive and user-friendly
-                        websites using HTML, CSS, Bootstrap, and JavaScript.
-                    </p>
-                    <p> I enjoy combining my experience in customer support
-                        with technical skills to better understand products,
-                        identify problems, and create practical solutions.
-                    </p>
-                </div>
-                <div class="about-highlights">
-                    <div class="highlight-card">
-                        <h3>3+</h3>
-                        <p>Years of Experience</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h3>34.8K+</h3>
-                        <p>Support Cases Resolved</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h3>100+</h3>
-                        <p>Clients Onboarded</p>
-                    </div>
-                    <div class="highlight-card">
-                        <h3>1,200+</h3>
-                        <p>Product Bugs Documented</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="impact">
-            <div class="section-heading">
-                <p>SUPPORT EXPERIENCE</p>
-                <h2>Measurable Impact</h2>
-                <p class="section-description">
-                    A snapshot of my customer support performance and the metrics
-                    I tracked while working as a Support Specialist.
-                </p>
-            </div>
-            <div class="support-content">
-                <div class="support-metrics">
-                    <div class="metric-card">
-                        <h3>34,837</h3>
-                        <p>Closed Tickets</p>
-                    </div>
-                    <div class="metric-card">
-                        <h3>71.4%</h3>
-                        <p>Overall CSAT</p>
-                    </div>
-                    <div class="metric-card">
-                        <h3>13m 40s</h3>
-                        <p>Non-Passport FRT</p>
-                    </div>
-                    <div class="metric-card">
-                        <h3>3m 23s</h3>
-                        <p>Live Chat SRT</p>
-                    </div>
-                </div>
-                <div class="support-dashboard">
-                    <p class="dashboard-label">
-                        SUPPORT PERFORMANCE DASHBOARD
-                    </p>
-                    <img src="images/support-metrics.png"
-                        alt="Support performance metrics dashboard"
-                        class="support-image">
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-            <div class="section-heading">
-                <p>WHAT I WORK WITH</p>
-                <h2>Skills</h2>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Customer Experience</h3>
-                    <ul>
-                        <li>Customer Support</li>
-                        <li>Customer Experience</li>
-                        <li>Technical Support</li>
-                        <li>Client Onboarding</li>
-                        <li>Issue Resolution</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3>Front-End Development</h3>
-                    <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>Bootstrap</li>
-                        <li>JavaScript</li>
-                        <li>Responsive Design</li>
-                    </ul>
-                </div>
-                <div class="skill-card">
-                    <h3>Tools & Platforms</h3>
-                    <ul>
-                        <li>Intercom</li>
-                        <li>HubSpot</li>
-                        <li>Notion</li>
-                        <li>Git & GitHub</li>
-                        <li>VS Code</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <div class="section-heading">
-                <p>MY WORK</p>
-                <h2>Projects</h2>
-                <p class="section-description">
-                    A selection of projects I've designed and developed, showcasing my
-                    skills in software development, API integrations and problem-solving.
-                </p>
-            </div>
-            <div class="projects-container">
-                                <article class="project-card">
-                    <div class="project-gallery">
-                        <img src="images/support-intelligence-dashboard.png"
-                            alt="Support Intelligence dashboard"
-                            class="gallery-image">
-                        <img src="images/support-intelligence-analytics.png"
-                            alt="Support Intelligence analytics"
-                            class="gallery-image">
-                        <img src="images/support-intelligence-team.png"
-                            alt="Support Intelligence team performance"
-                            class="gallery-image">
-                        <img src="images/support-intelligence-integrations.png"
-                            alt="Support Intelligence CRM integrations"
-                            class="gallery-image">
-                    </div>
-
-                    <div class="project-content">
-                        <p class="project-type">
-                            FULL-STACK DEVELOPMENT
-                        </p>
-
-                        <h3>Support Intelligence</h3>
-
-                        <p class="project-description">
-                            I designed and developed a multi-platform customer support
-                            analytics application that integrates with CRM platforms
-                            to help support teams track key metrics, monitor team
-                            performance, and analyse customer support operations
-                            from a unified dashboard.
-                        </p>
-
-                        <div class="project-details">
-                            <div>
-                                <strong>Role</strong>
-                                <p>Full-Stack Developer</p>
-                            </div>
-                            <div>
-                                <strong>Focus</strong>
-                                <p>SaaS Development, API Integrations</p>
-                            </div>
+                    <div class="hero-proof" role="group" aria-label="Career highlights">
+                        <div>
+                            <strong>3+</strong>
+                            <span>years in support</span>
                         </div>
-
-                        <div class="technologies">
-                            <span>React</span>
-                            <span>TypeScript</span>
-                            <span>Python</span>
-                            <span>FastAPI</span>
-                            <span>PostgreSQL</span>
-                            <span>REST API</span>
-                        </div>
-
-                        <div class="project-buttons">
-                            <a href="https://support-intelligence-three.vercel.app/"
-                                class="btn primary-btn" target="_blank"
-                                rel="noopener noreferrer">
-                                Live Application
-                            </a>
-
-                            <a href="https://github.com/ogbonnadaniel6-svg/support-intelligence-showcase"
-                                class="btn secondary-btn" target="_blank"
-                                rel="noopener noreferrer">
-                                View Documentation
-                            </a>
+                        <span class="proof-divider" aria-hidden="true"></span>
+                        <div>
+                            <strong>34K+</strong>
+                            <span>cases resolved</span>
                         </div>
                     </div>
-                </article>
+                </div>
 
-                <article class="project-card">
-                    <div class="project-gallery">
-                        <img src="images/car-wash-homepage.png"
-                            alt="Car wash subscription website homepage"
-                            class="gallery-image">
-                        <img src="images/car-wash-pricing.png"
-                            alt="Car wash subscription pricing section"
-                            class="gallery-image">
-                         <img src="images/car-wash-features.png"
-                            alt="Car wash subscription website features"
-                            class="gallery-image">
-                        <img src="images/car-wash-mobile.png"
-                            alt="Car wash subscription website on mobile"
-                            class="gallery-image">
+                <figure class="hero-portrait">
+                    <div class="portrait-backdrop" aria-hidden="true"></div>
+                    <img src="myimage.jpg" alt="Portrait of Daniel Ogbonna" fetchpriority="high" decoding="async">
+                    <figcaption>
+                        <span class="caption-icon" aria-hidden="true">✳</span>
+                        <span><strong>Customer first.</strong><small>Curious about how products work.</small></span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="section-shell">
+                <div class="section-heading">
+                    <p class="eyebrow">A little about me</p>
+                    <h2>Support experience with a builder’s mindset.</h2>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-copy">
+                        <p>
+                            I help customers get more from digital products: investigating
+                            technical issues, communicating clearly, and partnering with
+                            product and engineering teams to improve the experience.
+                        </p>
+                        <p>
+                            Alongside my support work, I’m developing my front-end skills
+                            and creating responsive websites with HTML, CSS, Bootstrap,
+                            and JavaScript. I enjoy turning what I learn from users into
+                            thoughtful, practical solutions.
+                        </p>
+                        <a class="text-link" href="#contact">More about working together</a>
                     </div>
 
+                    <div class="about-stats" role="group" aria-label="Experience highlights">
+                        <article class="stat-card">
+                            <span class="stat-icon" aria-hidden="true">01</span>
+                            <strong>3+</strong>
+                            <span>years of experience</span>
+                        </article>
+                        <article class="stat-card">
+                            <span class="stat-icon" aria-hidden="true">02</span>
+                            <strong>100+</strong>
+                            <span>clients onboarded</span>
+                        </article>
+                        <article class="stat-card stat-card-accent">
+                            <span class="stat-icon" aria-hidden="true">03</span>
+                            <strong>1,200+</strong>
+                            <span>product bugs documented</span>
+                        </article>
+                        <article class="stat-card">
+                            <span class="stat-icon" aria-hidden="true">04</span>
+                            <strong>34.8K+</strong>
+                            <span>support cases resolved</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                    <div class="project-content">
-                        <p class="project-type">
-                            FRONT-END DEVELOPMENT
-                        </p>
-                        <h3>Car Wash Subscription Website</h3>
-                        <p class="project-description">
-                            I designed and developed a responsive website for a
-                            car wash subscription service. The website allows
-                            customers to explore available subscription plans,
-                            understand the services offered, and navigate the
-                            site across desktop and mobile devices.
-                        </p>
-                        <div class="project-details">
-                            <div>
-                                <strong>Role</strong>
-                                <p>Front-End Developer</p>
+        <section class="impact-section" id="impact">
+            <div class="section-shell">
+                <div class="section-heading section-heading-light">
+                    <p class="eyebrow">Support experience</p>
+                    <h2>Reliable service, measured over time.</h2>
+                    <p class="section-description">
+                        A snapshot of the customer support results I tracked in my role
+                        as a Customer Experience Specialist.
+                    </p>
+                </div>
+
+                <div class="impact-metrics">
+                    <article class="impact-card">
+                        <span class="impact-label">Closed tickets</span>
+                        <strong>34,837</strong>
+                        <span class="impact-caption">customer tickets resolved</span>
+                    </article>
+                    <article class="impact-card">
+                        <span class="impact-label">Overall CSAT</span>
+                        <strong>71.4%</strong>
+                        <span class="impact-caption">customer satisfaction score</span>
+                    </article>
+                    <article class="impact-card">
+                        <span class="impact-label">Non-Passport FRT</span>
+                        <strong>13m 40s</strong>
+                        <span class="impact-caption">first response time</span>
+                    </article>
+                    <article class="impact-card">
+                        <span class="impact-label">Live Chat SRT</span>
+                        <strong>3m 23s</strong>
+                        <span class="impact-caption">subsequent response time</span>
+                    </article>
+                </div>
+
+                <div class="dashboard-preview">
+                    <div class="preview-heading">
+                        <div>
+                            <span class="preview-kicker">A closer look</span>
+                            <h3>Support performance dashboard</h3>
+                        </div>
+                        <span class="preview-hint">Select to enlarge</span>
+                    </div>
+                    <button class="image-trigger dashboard-trigger" type="button" aria-label="Enlarge support performance dashboard">
+                        <img src="images/support-metrics.png" alt="Support performance dashboard showing customer satisfaction, ticket volume, and response times" loading="lazy" decoding="async">
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills">
+            <div class="section-shell">
+                <div class="section-heading">
+                    <p class="eyebrow">What I bring</p>
+                    <h2>Skills for people and products.</h2>
+                    <p class="section-description">
+                        A mix of communication, technical problem-solving, and hands-on
+                        development practice.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <span class="skill-number">01 / PEOPLE</span>
+                        <h3>Customer experience</h3>
+                        <ul>
+                            <li>Customer support</li>
+                            <li>Technical troubleshooting</li>
+                            <li>Client onboarding</li>
+                            <li>Issue resolution</li>
+                            <li>Customer experience</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card skill-card-featured">
+                        <span class="skill-number">02 / BUILD</span>
+                        <h3>Front-end development</h3>
+                        <ul>
+                            <li>HTML and semantic markup</li>
+                            <li>CSS and responsive layouts</li>
+                            <li>JavaScript</li>
+                            <li>Bootstrap</li>
+                            <li>Responsive design</li>
+                        </ul>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-number">03 / TOOLS</span>
+                        <h3>Tools & platforms</h3>
+                        <ul>
+                            <li>Intercom</li>
+                            <li>HubSpot</li>
+                            <li>Notion</li>
+                            <li>Git & GitHub</li>
+                            <li>VS Code</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="section-shell">
+                <div class="section-heading projects-heading">
+                    <div>
+                        <p class="eyebrow">Selected work</p>
+                        <h2>Projects built around real needs.</h2>
+                    </div>
+                    <p class="section-description">
+                        Product thinking, responsive interfaces, and practical
+                        problem-solving in action.
+                    </p>
+                </div>
+
+                <div class="projects-list">
+                    <article class="project-card">
+                        <div class="project-gallery" role="group" aria-label="Support Intelligence screenshots">
+                            <button class="image-trigger" type="button" aria-label="Enlarge Support Intelligence dashboard screenshot">
+                                <img src="images/support-intelligence-dashboard.png" alt="Support Intelligence analytics dashboard" loading="lazy" decoding="async">
+                            </button>
+                            <button class="image-trigger" type="button" aria-label="Enlarge Support Intelligence analytics screenshot">
+                                <img src="images/support-intelligence-analytics.png" alt="Support Intelligence analytics and trends view" loading="lazy" decoding="async">
+                            </button>
+                            <button class="image-trigger" type="button" aria-label="Enlarge Support Intelligence team screenshot">
+                                <img src="images/support-intelligence-team.png" alt="Support Intelligence team performance view" loading="lazy" decoding="async">
+                            </button>
+                            <button class="image-trigger" type="button" aria-label="Enlarge Support Intelligence integrations screenshot">
+                                <img src="images/support-intelligence-integrations.png" alt="Support Intelligence CRM integrations view" loading="lazy" decoding="async">
+                            </button>
+                        </div>
+
+                        <div class="project-content">
+                            <p class="project-type">Full-stack development</p>
+                            <h3>Support Intelligence</h3>
+                            <p class="project-description">
+                                A customer support analytics application that brings CRM
+                                data into one place, helping teams track key metrics,
+                                monitor performance, and understand support operations.
+                            </p>
+                            <div class="project-meta">
+                                <div><strong>Role</strong><span>Full-stack developer</span></div>
+                                <div><strong>Focus</strong><span>SaaS product, API integrations</span></div>
                             </div>
-                            <div>
-                                <strong>Focus</strong>
-                                <p>Responsive Web Design</p>
+                            <div class="technologies">
+                                <span>React</span><span>TypeScript</span><span>Python</span>
+                                <span>FastAPI</span><span>PostgreSQL</span><span>REST API</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="button button-primary" href="https://support-intelligence-three.vercel.app/" target="_blank" rel="noopener noreferrer">Open application</a>
+                                <a class="button button-outline" href="https://github.com/ogbonnadaniel6-svg/support-intelligence-showcase" target="_blank" rel="noopener noreferrer">Project details</a>
                             </div>
                         </div>
-                        <div class="technologies">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>Bootstrap</span>
-                            <span>JavaScript</span>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-gallery" role="group" aria-label="Car wash subscription website screenshots">
+                            <button class="image-trigger" type="button" aria-label="Enlarge car wash website homepage screenshot">
+                                <img src="images/car-wash-homepage.png" alt="Car wash subscription website homepage" loading="lazy" decoding="async">
+                            </button>
+                            <button class="image-trigger" type="button" aria-label="Enlarge car wash pricing screenshot">
+                                <img src="images/car-wash-pricing.png" alt="Car wash subscription plans and pricing" loading="lazy" decoding="async">
+                            </button>
+                            <button class="image-trigger" type="button" aria-label="Enlarge car wash features screenshot">
+                                <img src="images/car-wash-features.png" alt="Car wash subscription website features" loading="lazy" decoding="async">
+                            </button>
+                            <button class="image-trigger" type="button" aria-label="Enlarge car wash mobile screenshot">
+                                <img src="images/car-wash-mobile.png" alt="Car wash subscription website on a mobile screen" loading="lazy" decoding="async">
+                            </button>
                         </div>
-                        <div class="project-buttons">
-                            <a href="https://car-wash-website-three.vercel.app"
-                                class="btn primary-btn" target="_blank" rel="noopener noreferrer">
-                                Live Website
-                            </a>
-                            <a href="https://github.com/ogbonnadaniel6-svg/car-wash-website"
-                                class="btn secondary-btn" target="_blank" rel="noopener noreferrer">
-                                View Code
-                            </a>
-                    </div>
-                </article>
+
+                        <div class="project-content">
+                            <p class="project-type">Front-end development</p>
+                            <h3>Car Wash Subscription Website</h3>
+                            <p class="project-description">
+                                A responsive website for a car wash subscription service.
+                                Customers can compare plans, learn about the service, and
+                                move through the experience on desktop or mobile.
+                            </p>
+                            <div class="project-meta">
+                                <div><strong>Role</strong><span>Front-end developer</span></div>
+                                <div><strong>Focus</strong><span>Responsive web design</span></div>
+                            </div>
+                            <div class="technologies">
+                                <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span>
+                            </div>
+                            <div class="project-actions">
+                                <a class="button button-primary" href="https://car-wash-website-three.vercel.app" target="_blank" rel="noopener noreferrer">Open website</a>
+                                <a class="button button-outline" href="https://github.com/ogbonnadaniel6-svg/car-wash-website" target="_blank" rel="noopener noreferrer">View code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
-        <section id="contact">
-            <div class="section-heading">
-                <p>GET IN TOUCH</p>
-                <h2>Let's Connect</h2>
-            </div>
-            <div class="contact-content">
-                <p> I'm open to opportunities in customer experience,
-                    customer support, technical support, and roles where
-                    I can combine my support experience with my growing
-                    front-end development skills.
-                </p>
-                <div class="contact-links">
-                    <a href="https://www.linkedin.com/in/ogbonnadaniel6" target="_blank">
-                        LinkedIn
-                    </a>
-                    <a href="https://github.com/ogbonnadaniel6" target="_blank">
-                        GitHub
-                    </a>
-                    <a href="https://x.com/Danfavour6" target="_blank">
-                        X (Formerly Twitter)
-                    </a>
-                    <br><p>Email: ogbonnadaniel6@gmail.com</p>
+        <section class="contact-section" id="contact">
+            <div class="section-shell contact-shell">
+                <div class="contact-card">
+                    <div>
+                        <p class="eyebrow">Get in touch</p>
+                        <h2>Let’s make the next experience better.</h2>
+                        <p>
+                            I’m open to opportunities in customer experience, customer
+                            support, technical support, and roles where I can combine
+                            support experience with front-end development.
+                        </p>
+                    </div>
+                    <div class="contact-actions">
+                        <a class="button button-light" href="mailto:ogbonnadaniel6@gmail.com">Email me</a>
+                        <div class="social-links" role="group" aria-label="Social profiles">
+                            <a href="https://www.linkedin.com/in/ogbonnadaniel6" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            <a href="https://github.com/ogbonnadaniel6" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://x.com/Danfavour6" target="_blank" rel="noopener noreferrer">X</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="footer-content">
-            <h3>Daniel Ogbonna</h3>
-            <p> Customer Experience & Support Specialist
-                building skills in Front-End Development.
-            </p>
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#impact">Impact</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <p class="copyright">&copy; 2026 Daniel Ogbonna. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="footer-shell">
+            <a class="footer-brand" href="#home">Daniel Ogbonna</a>
+            <p>Customer experience & support · Front-end development</p>
+            <span class="copyright">© 2026 Daniel Ogbonna</span>
         </div>
     </footer>
 
-        <div class="lightbox" id="lightbox">
-            <button class="lightbox-close" id="lightbox-close" aria-label="Close image">
-                &times;
-            </button>
-            <img id="lightbox-image" src="" alt="">
-        </div>
-<script src="script.js"></script>
+    <dialog class="lightbox" id="lightbox" aria-label="Image preview">
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image preview">Close <span aria-hidden="true">×</span></button>
+        <img id="lightbox-image" alt="">
+    </dialog>
 </body>
 </html>
+
